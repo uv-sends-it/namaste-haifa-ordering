@@ -1,5 +1,7 @@
 # Namaste Haifa – QR Ordering System
 
+> **Before you resume:** Read [HANDOFF.md](HANDOFF.md). The legacy setup below is for sandbox testing only; do not deploy open database rules or a demo PIN to a live system.
+
 ## Files
 
 | File | Purpose |
